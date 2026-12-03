@@ -9,5 +9,7 @@ package studentacademictaskmanagementsystemapp;
  * @author hanna
  */
 public class Assignment {
+    private String submissionMethod;
+    
     
 }
